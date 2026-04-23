@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Feb 17 18:37:26 2026
+# Process ID: 38184
+# Current directory: D:/Projects/Vivado/Lidar_Drone_Coprocessor
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent56088 D:\Projects\Vivado\Lidar_Drone_Coprocessor\Lidar_Drone_Coprocessor.xpr
+# Log file: D:/Projects/Vivado/Lidar_Drone_Coprocessor/vivado.log
+# Journal file: D:/Projects/Vivado/Lidar_Drone_Coprocessor\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.xpr
+update_compile_order -fileset sources_1

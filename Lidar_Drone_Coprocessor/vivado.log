@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Feb 17 18:37:26 2026
+# Process ID: 38184
+# Current directory: D:/Projects/Vivado/Lidar_Drone_Coprocessor
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent56088 D:\Projects\Vivado\Lidar_Drone_Coprocessor\Lidar_Drone_Coprocessor.xpr
+# Log file: D:/Projects/Vivado/Lidar_Drone_Coprocessor/vivado.log
+# Journal file: D:/Projects/Vivado/Lidar_Drone_Coprocessor\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.xpr
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Softwares/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:15 . Memory (MB): peak = 1363.766 ; gain = 182.516
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Feb 17 18:38:28 2026...

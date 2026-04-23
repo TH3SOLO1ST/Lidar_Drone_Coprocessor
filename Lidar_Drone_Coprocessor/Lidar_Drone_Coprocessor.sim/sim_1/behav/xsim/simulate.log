@@ -1,0 +1,3 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+$finish called at time : 1972400 ns : File "D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_system_test.v" Line 70

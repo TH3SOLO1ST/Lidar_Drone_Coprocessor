@@ -1,0 +1,15 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_decision_logic.v,1764185666,verilog,,,,tb_decision_logic,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_lidar_parser.v,1764185406,verilog,,,,tb_lidar_parser,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_system_test.v,1764186262,verilog,,,,tb_system_test,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_uart_rx.v,1764185033,verilog,,,,tb_uart_rx,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_uart_tx.v,1764185970,verilog,,,,tb_uart_tx,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/decision_logic.v,1764185634,verilog,,D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/lidar_parser.v,,decision_logic,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/lidar_parser.v,1764185371,verilog,,D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/top_module.v,,lidar_parser,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/top_module.v,1764186214,verilog,,D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/uart_rx.v,,top_module,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/uart_rx.v,1764184984,verilog,,D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/uart_tx.v,,uart_rx,,,,,,,,
+D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sources_1/new/uart_tx.v,1764185960,verilog,,D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_system_test.v,,uart_tx,,,,,,,,

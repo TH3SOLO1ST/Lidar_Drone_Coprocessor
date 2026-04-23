@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Lidar_Drone_Coprocessor.srcs/sources_1/new/decision_logic.v" \
+"../../../../Lidar_Drone_Coprocessor.srcs/sim_1/new/tb_decision_logic.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

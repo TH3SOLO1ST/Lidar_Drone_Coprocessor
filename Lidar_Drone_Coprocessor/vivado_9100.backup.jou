@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Dec  1 23:09:56 2025
+# Process ID: 9100
+# Current directory: D:/Projects/Vivado/Lidar_Drone_Coprocessor
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent23928 D:\Projects\Vivado\Lidar_Drone_Coprocessor\Lidar_Drone_Coprocessor.xpr
+# Log file: D:/Projects/Vivado/Lidar_Drone_Coprocessor/vivado.log
+# Journal file: D:/Projects/Vivado/Lidar_Drone_Coprocessor\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Projects/Vivado/Lidar_Drone_Coprocessor/Lidar_Drone_Coprocessor.xpr
+update_compile_order -fileset sources_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+close_design
+open_run impl_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+current_design impl_1
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
